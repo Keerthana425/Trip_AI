@@ -1,0 +1,327 @@
+# ✈️ TripCraft AI – Intelligent Travel Planner
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-blue?logo=react" />
+  <img src="https://img.shields.io/badge/Node.js-Express-green?logo=node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-Atlas-green?logo=mongodb" />
+  <img src="https://img.shields.io/badge/Gemini-AI-blueviolet" />
+  <img src="https://img.shields.io/badge/License-MIT-yellow" />
+</p>
+
+## 🌍 Overview
+
+**TripCraft AI** is an AI-powered travel planning platform that helps users create personalized travel itineraries, manage expenses, track budgets, receive intelligent travel recommendations, monitor weather, chat with an AI travel assistant, and export complete travel plans as PDF reports.
+
+Built using the **MERN Stack** with **Google Gemini AI**, TripCraft AI delivers a modern, intuitive, and intelligent travel planning experience.
+
+---
+
+## ✨ Features
+
+### 🤖 AI Trip Planner
+- Generate personalized day-wise itineraries
+- AI-powered recommendations based on:
+  - Destination
+  - Budget
+  - Travel style
+  - Food preferences
+  - Number of travelers
+
+---
+
+### 💰 Smart Budget Tracker
+
+- Track trip expenses
+- Real-time budget calculation
+- Expense history
+- Expense category management
+- Budget utilization analytics
+
+---
+
+### 💬 AI Travel Assistant
+
+Ask AI about:
+
+- Places to visit
+- Restaurants
+- Local attractions
+- Weather
+- Travel tips
+- Packing suggestions
+- Local culture
+
+Powered by **Google Gemini AI**.
+
+---
+
+### ☀ Live Weather
+
+- Real-time weather information
+- Temperature
+- Forecast
+- Weather conditions
+- Destination weather insights
+
+---
+
+### 🗺 Interactive Maps
+
+- Destination mapping
+- Place discovery
+- Travel route visualization
+- Location information
+
+---
+
+### 📦 Packing Checklist
+
+Generate smart packing suggestions based on:
+
+- Destination
+- Weather
+- Trip duration
+- Travel style
+
+---
+
+### 📄 PDF Export
+
+Generate beautiful travel reports including:
+
+- Complete itinerary
+- Budget summary
+- Packing checklist
+- Expense report
+
+---
+
+### 🔐 Authentication
+
+- User Registration
+- Login
+- JWT Authentication
+- Secure API Access
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Router
+- Axios
+- Framer Motion
+- Material Symbols
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- bcrypt.js
+- jsPDF
+
+### AI
+
+- Google Gemini API
+
+### APIs
+
+- Weather API
+- Google Gemini API
+
+---
+
+## 📂 Project Structure
+
+```
+TripCraft-AI/
+│
+├── client/
+│   ├── src/
+│   ├── public/
+│   ├── package.json
+│   └── .env
+│
+├── server/
+│   ├── controllers/
+│   ├── routes/
+│   ├── models/
+│   ├── middleware/
+│   ├── config/
+│   ├── package.json
+│   └── .env
+│
+└── README.md
+```
+
+---
+
+## 🚀 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/TripCraft-AI.git
+```
+
+---
+
+### Install Frontend
+
+```bash
+cd client
+npm install
+```
+
+---
+
+### Install Backend
+
+```bash
+cd ../server
+npm install
+```
+
+---
+
+## 🔑 Environment Variables
+
+### Server (.env)
+
+```env
+PORT=5000
+
+MONGODB_URI=YOUR_MONGODB_URI
+
+JWT_SECRET=YOUR_SECRET
+
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+
+CLIENT_URL=http://localhost:5173
+```
+
+---
+
+### Client (.env)
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+---
+
+## ▶ Running the Project
+
+### Backend
+
+```bash
+cd server
+npm run dev
+```
+
+---
+
+### Frontend
+
+```bash
+cd client
+npm run dev
+```
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots here after deployment.
+
+Example:
+
+- Landing Page
+- AI Planner
+- Dashboard
+- Expense Tracker
+- AI Chat
+- PDF Export
+
+---
+
+## 🔮 Future Enhancements
+
+- ✈ Flight Booking Integration
+- 🏨 Hotel Booking Integration
+- 📍 Google Maps Directions
+- 🎤 Voice AI Assistant
+- 🌐 Multi-language Support
+- 📱 Mobile Application
+- 👥 Group Trip Planning
+- ❤️ Favorite Destinations
+- 📅 Calendar Integration
+- 🔔 Smart Notifications
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit changes
+
+```bash
+git commit -m "Added feature"
+```
+
+4. Push
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 👨‍💻 Author
+
+**Vikas Nallana**
+
+Computer Science Engineering (AI & ML)
+
+📧 Email: your-email@example.com
+
+🔗 LinkedIn: https://linkedin.com/in/your-profile
+
+🐙 GitHub: https://github.com/yourusername
+
+---
+
+## ⭐ Support
+
+If you like this project, please consider giving it a ⭐ on GitHub.
+
+It really helps!
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+<p align="center">
+Made with ❤️ using React, Node.js, MongoDB & Google Gemini AI
+</p>
